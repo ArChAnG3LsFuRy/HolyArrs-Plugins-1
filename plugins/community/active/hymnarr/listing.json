@@ -6,8 +6,8 @@
     "Y4JS0N"
   ],
   "repo": "https://github.com/Y4JS0N/hymnarr",
-  "tag": "0.1.6",
-  "commit": "ee48362b6546fc3f6b69e4faf2cd3cc523278e29",
-  "icon_url": "https://raw.githubusercontent.com/Y4JS0N/hymnarr/ee48362b6546fc3f6b69e4faf2cd3cc523278e29/icon.svg",
+  "tag": "0.1.12",
+  "commit": "764e8d8c09c1de04208ec000fe10de6e02022fbd",
+  "icon_url": "https://raw.githubusercontent.com/Y4JS0N/hymnarr/764e8d8c09c1de04208ec000fe10de6e02022fbd/icon.svg",
   "min_app_version": "1.4.0"
 }

@@ -81,8 +81,8 @@
   },
   "authors": ["ArChAnG3LsFuRy"],
   "repo": "https://github.com/ArChAnG3LsFuRy/postarr-holyarrs",
-  "tag": "1.0.10",
-  "commit": "72cdc1414abca1e3dda3175f16e85206b625ee8c",
-  "icon_url": "https://raw.githubusercontent.com/ArChAnG3LsFuRy/postarr-holyarrs/72cdc1414abca1e3dda3175f16e85206b625ee8c/icon.svg",
+  "tag": "1.0.11",
+  "commit": "63f4301d25a839c6473af4691a331c5ccaf0c2fc",
+  "icon_url": "https://raw.githubusercontent.com/ArChAnG3LsFuRy/postarr-holyarrs/63f4301d25a839c6473af4691a331c5ccaf0c2fc/icon.svg",
   "min_app_version": "1.3.32"
 }
